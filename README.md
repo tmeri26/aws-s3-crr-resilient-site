@@ -31,7 +31,7 @@ This project demonstrates an enterprise-grade S3 deployment featuring Cross-Regi
 
 ![Replication Verification](docs/images/replication-verification.png)
 
----
+![Website Verification](docs/images/website-verification.png)
 
 ## 🛠️ How to Replicate This Setup
 
